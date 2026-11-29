@@ -5,10 +5,13 @@ import xmen from "../assets/xmen.png";
 import four from "../assets/four.png";
 import wakanda from "../assets/wakanda.png";
 import avengers from "../assets/avenger.png";
+import doom_logo from "../assets/doom_logo.png";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faLocationArrow } from "@fortawesome/free-solid-svg-icons";
 
 const Hero = () => {
   return (
-    <div className="text-white  relative  flex flex-col items-center justify-center">
+    <div className="text-white bg-black  relative  flex flex-col items-center justify-center">
       <div className="uppercase px-22 absolute top-2 font-milk flex  w-full items-center justify-between">
         <div className="flex gap-2   ">
           <span className="border-2 px-5 text-sm rounded-full flex items-center justify-center py-1">
@@ -91,6 +94,29 @@ const Hero = () => {
       <div className="rounded-full top-40 h-110 w-110 absolute bg-[#002e14]"></div>
       <div className="absolute doomAnimate z-3 top-50">
         <img className="h-200" src={doom} alt="" />
+      </div>
+
+      <div className="flex w-full px-16 items-center justify-between flex-row font-milk mb-50">
+        <div className="flex flex-col gap-2">
+          <h6 className="flex items-center gap-2 tracking-[5px]">
+            <img className="h-6" src={doom_logo} alt="" />
+            Doomsday Story
+          </h6>
+          <p className=" text-[#6d6d6d] max-w-sm text-[11px] tracking-[2px]">
+            PART A. . . Earth's Mightiest Heroes reunite as the Avengers face
+            their greatest threat yet in Marvel's epic next chapter, Avengers:
+            Doomsday...
+          </p>
+        </div>
+
+        <div className="flex items-center gap-12">
+          <div className="border  px-8 cursor-pointer hover:bg-[#062C24] duration-400 hover:border-[#062C24] rounded-full py-4 flex  gap-2">
+            Book now <FontAwesomeIcon icon={faLocationArrow} />
+          </div>
+          <div className="">
+            <img className="h-26 rotate-18" src={doom_logo} alt="" />
+          </div>
+        </div>
       </div>
     </div>
   );
