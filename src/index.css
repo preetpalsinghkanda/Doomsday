@@ -33,3 +33,18 @@
 .doomAnimate {
     animation: float 3s ease-in-out infinite;
 }
+
+
+@keyframes bar {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.barAnimate {
+    animation: bar 24s linear infinite;
+}

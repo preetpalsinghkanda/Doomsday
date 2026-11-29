@@ -8,10 +8,11 @@ import avengers from "../assets/avenger.png";
 import doom_logo from "../assets/doom_logo.png";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faLocationArrow } from "@fortawesome/free-solid-svg-icons";
+import Bar from "./Bar";
 
 const Hero = () => {
   return (
-    <div className="text-white bg-black  relative  flex flex-col items-center justify-center">
+    <div className="text-white  bg-black  relative  flex flex-col items-center justify-center">
       <div className="uppercase px-22 absolute top-2 font-milk flex  w-full items-center justify-between">
         <div className="flex gap-2   ">
           <span className="border-2 px-5 text-sm rounded-full flex items-center justify-center py-1">
@@ -96,7 +97,11 @@ const Hero = () => {
         <img className="h-200" src={doom} alt="" />
       </div>
 
-      <div className="flex w-full px-16 items-center justify-between flex-row font-milk mb-50">
+      <div className="absolute top-[50%] rotate-6 w-full pointer-events-none ">
+        <Bar />
+      </div>
+
+      <div className="flex translate-y-30 w-full px-16 items-center justify-between flex-row font-milk mb-50">
         <div className="flex flex-col gap-2">
           <h6 className="flex items-center gap-2 tracking-[5px]">
             <img className="h-6" src={doom_logo} alt="" />
@@ -110,14 +115,19 @@ const Hero = () => {
         </div>
 
         <div className="flex items-center gap-12">
-          <div className="border  px-8 cursor-pointer hover:bg-[#062C24] duration-400 hover:border-[#062C24] rounded-full py-4 flex  gap-2">
+          <a
+            href=""
+            className="border  px-8 cursor-pointer hover:bg-[#062C24] duration-400 hover:border-[#062C24] rounded-full py-4 flex  gap-2"
+          >
             Book now <FontAwesomeIcon icon={faLocationArrow} />
-          </div>
+          </a>
           <div className="">
             <img className="h-26 rotate-18" src={doom_logo} alt="" />
           </div>
         </div>
       </div>
+
+      <Bar />
     </div>
   );
 };
