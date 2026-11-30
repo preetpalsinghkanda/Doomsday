@@ -116,7 +116,7 @@ const Hero = () => {
 
         <div className="flex items-center gap-12">
           <a
-            href=""
+            href="https://www.fandango.com/avengers-doomsday-2026-237176/movie-overview"
             className="border  px-8 cursor-pointer hover:bg-[#062C24] duration-400 hover:border-[#062C24] rounded-full py-4 flex  gap-2"
           >
             Book now <FontAwesomeIcon icon={faLocationArrow} />

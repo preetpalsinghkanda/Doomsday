@@ -1,5 +1,5 @@
 import React from "react";
-import logo from "../assets/logo.png";
+import logo from "../assets/doomsday.png";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
   faMagnifyingGlass,
@@ -28,10 +28,10 @@ const Navbar = () => {
         </li>
       </ul>
       <div className="flex gap-1">
-        <span className="h-13 w-13 flex items-center justify-center border-2 rounded-full hover:bg-[#3e5915] hover:border-0 duration-50 cursor-pointer text-[18px] hover:text-[22px]">
+        <span className="h-13 w-13 flex items-center justify-center border-2 rounded-full hover:bg-[#012722] hover:border-0 duration-50 cursor-pointer text-[18px] hover:text-[22px]">
           <FontAwesomeIcon style={{}} className="" icon={faMagnifyingGlass} />
         </span>
-        <span className="h-13 w-13 rounded-full flex items-center justify-center border-2 hover:bg-[#3a5915] duration-50 cursor-pointer hover:border-0 text-[18px] hover:text-[22px]">
+        <span className="h-13 w-13 rounded-full flex items-center justify-center border-2 hover:bg-[#012722] duration-50 cursor-pointer hover:border-0 text-[18px] hover:text-[22px]">
           <FontAwesomeIcon style={{}} icon={faUser} />
         </span>
         <span className="h-13 bg-white w-13 flex items-center justify-center rounded-full border-2 cursor-pointer">

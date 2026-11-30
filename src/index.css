@@ -1,5 +1,10 @@
 @import "tailwindcss";
 
+* {
+    box-sizing: border-box;
+}
+
+
 @font-face {
     font-family: 'Bebas Neu';
     src: url(./assets/Fonts/Bebas-Neue-Pro-Bold-BF66cf3d7770dfe.ttf);
