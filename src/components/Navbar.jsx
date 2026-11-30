@@ -9,7 +9,7 @@ import { faUser } from "@fortawesome/free-regular-svg-icons";
 
 const Navbar = () => {
   return (
-    <div className=" py-6 mb-14 text-white bg-black px-16 flex items-center justify-between ">
+    <div className=" py-6 mb-14  text-white bg-black px-16 flex items-center justify-between ">
       <div className="h-12">
         <img className="h-full w-full object-contain" src={logo} alt="" />
       </div>

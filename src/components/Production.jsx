@@ -6,7 +6,7 @@ import { faCirclePlay } from "@fortawesome/free-solid-svg-icons";
 
 const Production = () => {
   return (
-    <div className="border-white justify-between  py-20 flex border px-16 bg-black text-white">
+    <div className=" justify-between  py-20 flex  px-16 bg-black text-white">
       <div className="flex flex-col gap-5">
         <div className="tracking-[5px] flex font-milk gap-2 ">
           <img className="h-6" src={doomLogo} alt="" />

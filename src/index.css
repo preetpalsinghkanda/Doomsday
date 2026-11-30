@@ -4,6 +4,9 @@
     box-sizing: border-box;
 }
 
+body {
+    background-color: black;
+}
 
 @font-face {
     font-family: 'Bebas Neu';
@@ -52,4 +55,9 @@
 
 .barAnimate {
     animation: bar 24s linear infinite;
+}
+
+
+.group:hover .group-hover\:fa-shake {
+    animation: fa-shake 1s infinite;
 }
