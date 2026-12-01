@@ -37,7 +37,7 @@ const Photos = () => {
   }
 
   return (
-    <div className="  relative border-b-10 rounded-bl-[70px] flex mt-10  rounded-br-[70px] text-white h-60 bg-black border-[#102C25]">
+    <div className="  relative border-b-10 rounded-bl-[70px] flex  mb-50  rounded-br-[70px] text-white h-60 bg-black border-[#102C25]">
       <div className="font-milk tracking-[5px]">
         <div className="absolute left-15">
           <h6>Motion Picture Association</h6>
@@ -107,7 +107,7 @@ const Photos = () => {
         </div>
         <div
           onClick={nextImg}
-          className="flex group right-15 -bottom-16 absolute items-center justify-center w-30 h-30 rounded-full bg-white cursor-pointer"
+          className="flex group   right-15 -bottom-16 absolute items-center justify-center w-30 h-30 rounded-full bg-white cursor-pointer"
         >
           <FontAwesomeIcon
             className="group-hover:fa-shake  text-black text-2xl"
