@@ -45,7 +45,7 @@ const Countdown = () => {
 
   return (
     <div
-      className="h-full relative"
+      className="h-full relative overflow-hidden"
       style={{
         backgroundImage: `url(${countdownImg})`,
         backgroundSize: "cover",
@@ -53,6 +53,14 @@ const Countdown = () => {
         backgroundPosition: "center",
       }}
     >
+      <div
+        style={{
+          background:
+            "linear-gradient(to bottom ,#c9cdcc 0%,#c9cdcc 0% ,  #c9cdcc00 100% ",
+        }}
+        className="absolute pointer-events-none top-0 h-1/7 inset-x-0"
+      />
+
       <div className="absolute -translate-x-1/2 translate-y-16 top-1/2 gap-2  flex items-center flex-col left-1/2  text-white">
         <h4 className="text-5xl  font-extrabold font-milk tracking-[8px]">
           doomsday is coming
