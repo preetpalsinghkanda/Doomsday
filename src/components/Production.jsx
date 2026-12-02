@@ -2,7 +2,11 @@ import React from "react";
 import logo_production from "../assets/logo.png";
 import doomLogo from "../assets/doom_logo.png";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faCirclePlay } from "@fortawesome/free-solid-svg-icons";
+import {
+  faCirclePlay,
+  faLocationArrow,
+  faClapperboard,
+} from "@fortawesome/free-solid-svg-icons";
 
 const Production = () => {
   return (
@@ -37,9 +41,48 @@ const Production = () => {
             />
           </a>
         </div>
-        <div className="h-30 border w-30 rounded-full flex items-center justify-center "></div>
 
-        <div className="h-30 w-30 border rounded-full flex items-center justify-center"></div>
+        <div className="h-30 bg-[#012722] flex-col w-30 text-white duration-500 transition-all ease-out cursor-pointer relative group rounded-full flex items-center   justify-center">
+          <span className="text-[20px] font-bold">website</span>
+          <span className="text-5xl leading-none gap-1  flex items-end  font-bebas">
+            15{" "}
+            <span className="text-sm  font-milk leading-none -translate-y-2">
+              july
+            </span>
+          </span>
+          <a
+            href="https://www.avengersdoomsday.me/"
+            className="   px-2  py-3 flex items-center justify-center bg-[#008000] rounded-full absolute transition-all duration-300 opacity-0 group-hover:opacity-100 -bottom-2 right-0"
+          >
+            <FontAwesomeIcon
+              style={{ color: "white" }}
+              fade
+              className="text-2xl"
+              icon={faLocationArrow}
+            />
+          </a>
+        </div>
+
+        <div className="h-30 w-30 group cursor-pointer relative    text-white   bg-[#242424] rounded-full flex items-center justify-center flex-col">
+          <div className="flex flex-col text-center font-extrabold tracking-[1px]">
+            <span>Infinity</span>
+            <span>vision</span>
+          </div>
+          <span className="tracking-[1px] font-bebas text-3xl">
+            5.5 <span className="!font-milk !lowercase !text-sm">k</span>
+          </span>
+          <a
+            className="px-2 rounded-full bg-[#008000] absolute transition-all py-3 flex items-center justify-center duration-300 opacity-0 group-hover:opacity-100 -bottom-2 right-0"
+            href="https://www.infinityvisiontickets.com/"
+          >
+            <FontAwesomeIcon
+              style={{ color: "white" }}
+              fade
+              className="text-2xl"
+              icon={faClapperboard}
+            />
+          </a>
+        </div>
       </div>
 
       <div>

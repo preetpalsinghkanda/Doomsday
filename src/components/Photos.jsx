@@ -88,19 +88,19 @@ const Photos = () => {
         <div className="absolute right-15 flex gap-2">
           <a
             href="https://www.instagram.com/marvel"
-            className="bg-[#242424] rounded-full text-2xl p-2 "
+            className="bg-[#242424] hover:bg-white duration-500 hover:text-black rounded-full text-2xl p-2 "
           >
             <FontAwesomeIcon icon={faInstagram} />
           </a>
           <a
             href="https://x.com/Marvel"
-            className="bg-[#242424] rounded-full text-2xl p-2"
+            className="bg-[#242424] rounded-full text-2xl p-2 duration-500 hover:text-black hover:bg-white "
           >
             <FontAwesomeIcon icon={faXTwitter} />
           </a>
           <a
             href="https://www.youtube.com/@marvel"
-            className="bg-[#242424] p-2 text-2xl rounded-full"
+            className="bg-[#242424] p-2 text-2xl rounded-full duration-500 hover:text-black hover:bg-white"
           >
             <FontAwesomeIcon icon={faYoutube} />
           </a>

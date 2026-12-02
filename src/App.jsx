@@ -6,7 +6,7 @@ import Production from "./components/Production";
 import Photos from "./components/Photos";
 import Director from "./components/Director";
 import Countdown from "./components/Countdown";
-import Theaters from "./components/theaters";
+import Theater from "./components/theater";
 
 const App = () => {
   return <div className="bg-black  h-screen max-w-[100rem]">
@@ -17,7 +17,7 @@ const App = () => {
     <Photos/>
     {/* <Production/> */}
     <Director/>
-    <Theaters/>
+    <Theater/>
     <Countdown/>
 
 

@@ -9,6 +9,10 @@ body {
     background-color: #102c253d ;
 }
 
+::-webkit-scrollbar{
+    display: none;
+}
+
 @font-face {
     font-family: 'Bebas Neu';
     src: url(./assets/Fonts/Bebas-Neue-Pro-Bold-BF66cf3d7770dfe.ttf);

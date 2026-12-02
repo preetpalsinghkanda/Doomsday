@@ -32,11 +32,11 @@ const Hero = () => {
         {/* avengers */}
         <div className="relative group cursor-pointer">
           <img
-            className="absolute inset-0 opacity-0 group-hover:opacity-100 duration-290"
+            className="absolute inset-0 opacity-0 group-hover:opacity-100 duration-500"
             src={avengers}
             alt=""
           />
-          <span className="group-hover:opacity-0 transition-opacity duration-290">
+          <span className="group-hover:opacity-0 transition-opacity duration-500">
             avengers
           </span>
         </div>
@@ -44,11 +44,11 @@ const Hero = () => {
         {/* thumder */}
         <div className="relative group cursor-pointer">
           <img
-            className="w-55 absolute inset-0 opacity-0 -top-2 group-hover:opacity-100 duration-290"
+            className="w-55 absolute inset-0 opacity-0 -top-2 group-hover:opacity-100 duration-500"
             src={thunder}
             alt=""
           />
-          <span className="group-hover:opacity-0 transition-opacity duration-290">
+          <span className="group-hover:opacity-0 transition-opacity duration-500">
             Thunderbolts
           </span>
         </div>
@@ -56,11 +56,11 @@ const Hero = () => {
         {/* x-men  */}
         <div className="relative group cursor-pointer">
           <img
-            className=" h-full w-full absolute inset-0 opacity-0 -top-2 group-hover:opacity-100 duration-290"
+            className=" h-full w-full absolute inset-0 opacity-0 -top-2 group-hover:opacity-100 duration-500"
             src={xmen}
             alt=""
           />
-          <span className="group-hover:opacity-0 transition-opacity duration-290">
+          <span className="group-hover:opacity-0 transition-opacity duration-500">
             X-men
           </span>
         </div>
@@ -68,22 +68,22 @@ const Hero = () => {
         {/* fantastic four  */}
         <div className="relative group cursor-pointer ">
           <img
-            className="inset-0 absolute  opacity-0 group-hover:opacity-100 duration-290 -top-6"
+            className="inset-0 absolute  opacity-0 group-hover:opacity-100 duration-500 -top-6"
             src={four}
             alt=""
           />
-          <span className="group-hover:opacity-0 transition-opacity duration-290">
+          <span className="group-hover:opacity-0 transition-opacity duration-500">
             Fantastic Four
           </span>
         </div>
         {/* Wakandans */}
         <div className="relative group cursor-pointer">
           <img
-            className="inset-0 opacity-0 absolute group-hover:opacity-100 -top-3 duration-290 "
+            className="inset-0 opacity-0 absolute group-hover:opacity-100 -top-3 duration-500 "
             src={wakanda}
             alt=""
           />
-          <span className="group-hover:opacity-0 transition-opacity duration-290">
+          <span className="group-hover:opacity-0 transition-opacity duration-500">
             Wakandans
           </span>
         </div>
